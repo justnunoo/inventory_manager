@@ -1,4 +1,5 @@
-import DashBoard from "@/components/dashboard/dashboard";
+// import DashBoard from "@/components/dashboard/dashboard";
+import DashBoard from "@/components/test/testComponent";
 import MyTableauDashboard from "@/components/tableauDashboard/tableauDashboard";
 
 export default function HomePage() {
